@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игровой Портал - Уровни Приключений</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 GamePortal</h1>
+            <p>Пройди все уровни и стань легендой!</p>
+        </header>
+
+        <main>
+            <section class="levels-section">
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-text">
+                        <span id="currentLevel">1</span>/10 уровней
+                    </div>
+                </div>
+
+                <div class="levels-grid" id="levelsGrid">
+                </div>
+
+                <div class="games-list">
+                    <h2>Доступные игры</h2>
+                    <ul id="gamesList">
+                        <li>🏃 Parkour World</li>
+                        <li>⚔️ Battle Arena</li>
+                        <li>🧩 Puzzle Master</li>
+                        <li>🚀 Space Shooter</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
